@@ -54,6 +54,7 @@ I make landnav-style topographic map sheets of real places from public terrain a
 |---------|------------|
 | [blood-wikilink](https://github.com/raythurman2386/blood-wikilink) | Obsidian-style wikilinks, headings and block references for Markdown, in pure Blood. My first Blood package |
 | [muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint) | Read-only Muninn vault linter in Blood: broken wikilinks, heading and block fragments, duplicate titles |
+| [blood-vault](https://github.com/raythurman2386/blood-vault) | Pure-Blood read-only toolkit for Muninn and Obsidian vaults, with a CLI and stdio MCP server |
 | [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) | Flat YAML-style frontmatter reader for Markdown, in pure Blood |
 | [blood-landnav](https://github.com/raythurman2386/blood-landnav) | LandNav Field Kit, a pure-Blood geospatial field kit for my land nav maps |
 | [bloodsheds](https://github.com/raythurman2386/bloodsheds) | Pure-Blood port of pysheds for raster hydrology, with a CLI and WebAssembly build |
