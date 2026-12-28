@@ -60,6 +60,7 @@ I make landnav-style topographic map sheets of real places from public terrain a
 | [bloodsheds](https://github.com/raythurman2386/bloodsheds) | Pure-Blood port of pysheds for raster hydrology, with a CLI and WebAssembly build |
 | [dropet](https://github.com/raythurman2386/dropet) | A tiny blood-drop desktop pet in pure Blood, with a [pure-Rust port](https://github.com/raythurman2386/dropet-rs) |
 | [rook](https://github.com/raythurman2386/rook) | A Starship-compatible cross-shell prompt written in pure Blood |
+| [blood-ttfx](https://github.com/raythurman2386/blood-ttfx) | Terminal text effects in pure Blood: all 37 ttfx effects, a screensaver mode, `.ttfx` motion cartridges and HTML export |
 
 ---
 
@@ -90,4 +91,4 @@ Some agent, client, and GIS tooling stays private. If you want to talk shop or a
 
 ---
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-28*
