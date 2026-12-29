@@ -61,6 +61,7 @@ I make landnav-style topographic map sheets of real places from public terrain a
 | [dropet](https://github.com/raythurman2386/dropet) | A tiny blood-drop desktop pet in pure Blood, with a [pure-Rust port](https://github.com/raythurman2386/dropet-rs) |
 | [rook](https://github.com/raythurman2386/rook) | A Starship-compatible cross-shell prompt written in pure Blood |
 | [blood-ttfx](https://github.com/raythurman2386/blood-ttfx) | Terminal text effects in pure Blood: all 37 ttfx effects, a screensaver mode, `.ttfx` motion cartridges and HTML export |
+| [bleedwire](https://github.com/raythurman2386/bleedwire) | A ripwire-style code map for Blood projects, written in Blood: find where to make a change, what it could break and which tests to run, with a CLI and stdio MCP server |
 
 ---
 
